@@ -28,6 +28,7 @@ Currently it has rows covering 09/20/2016 to 10/18/2016, at 3hr interval
 * ...
 * dt180_pressure : weather data from weather table 
 * ...
+* is_holiday: 0-> not holiday, 1-> is a Chinese holiday
 
 ## Too many columns?
 To get started for predicting volume for tollgate 1, direction 0
